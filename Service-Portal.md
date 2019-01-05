@@ -2,7 +2,7 @@
 ***
 
 * Introduction
-* Welcome
+* [Welcome](https://github.com/gpunalkar/sp/wiki/Welcome)
 * Before you begin...
 * Configure the Portal
 * Exercise 1: Set Up Your Development Environment
